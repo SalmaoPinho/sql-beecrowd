@@ -1,0 +1,13 @@
+# PostgreSQL data
+postgres_data/
+
+# Environment files (optional - uncomment if you want to keep credentials private)
+# .env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
