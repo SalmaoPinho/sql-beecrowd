@@ -19,5 +19,23 @@ INSERT INTO customers (id, name, street, city, state, credit_limit) VALUES
 (4, 'Jane Ester', 'Av 7 de setembro', 'Erechim', 'RS', 800.00),
 (5, 'Marcos Antônio dos Santos', 'Av Farrapos', 'Porto Alegre', 'RS', 4250.25);
 
+-- Create products table
+CREATE TABLE products (
+    id INTEGER PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    amount INTEGER,
+    price NUMERIC(10, 2)
+);
+
+-- Insert products data
+INSERT INTO products (id, name, amount, price) VALUES
+(1, 'Two-doors wardrobe', 100, 800.00),
+(2, 'Dining table', 1000, 560.00),
+(3, 'Towel holder', 10000, 25.50),
+(4, 'Computer desk', 350, 320.50),
+(5, 'Chair', 3000, 210.64),
+(6, 'Single bed', 750, 460.00);
+
 -- Verify data
-SELECT id,name  FROM products WHERE price > 100.00 or price < 10.00;
+SELECT * FROM customers;
+SELECT * FROM products;
